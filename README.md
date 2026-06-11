@@ -1,4 +1,4 @@
-# Proyecto Java Maven - Examen T2
+# Proyecto Java Maven - Examen T2 - Eduardo Rafael Principe Leon
 
 ## 📌 Descripción
 Este proyecto corresponde al **Examen T2 de Lenguaje de Programación II**.  
